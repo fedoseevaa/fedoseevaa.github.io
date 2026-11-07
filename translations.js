@@ -52,7 +52,7 @@ window.TRANSLATIONS = {
       other: "Experienced with",
       languages: "Languages",
       softTitle: "Soft skills",
-      lang: { ru: "Russian — Native", en: "English — C1", tr: "Turkish — B1", it: "Italian — B1", fr: "French — A2" },
+      lang: { ru: "Russian — Native", en: "English — C1", tr: "Turkish — B1", it: "Italian — B1", fr: "French — B1" },
       soft: {
         research: "Research & analytical skills",
         analytical: "Analytical thinking",
@@ -161,7 +161,7 @@ window.TRANSLATIONS = {
       other: "Есть опыт работы",
       languages: "Языки",
       softTitle: "Гибкие навыки",
-      lang: { ru: "Русский — родной", en: "Английский — C1", tr: "Турецкий — B1", it: "Итальянский — B1", fr: "Французский — A2" },
+      lang: { ru: "Русский — родной", en: "Английский — C1", tr: "Турецкий — B1", it: "Итальянский — B1", fr: "Французский — B1" },
       soft: {
         research: "Исследовательские и аналитические навыки",
         analytical: "Аналитическое мышление",
@@ -270,7 +270,7 @@ window.TRANSLATIONS = {
       other: "Esperienza con",
       languages: "Lingue",
       softTitle: "Competenze trasversali",
-      lang: { ru: "Russo — Madrelingua", en: "Inglese — C1", tr: "Turco — B1", it: "Italiano — B1", fr: "Francese — A2" },
+      lang: { ru: "Russo — Madrelingua", en: "Inglese — C1", tr: "Turco — B1", it: "Italiano — B1", fr: "Francese — B1" },
       soft: {
         research: "Capacità di ricerca e analisi",
         analytical: "Pensiero analitico",
@@ -379,7 +379,7 @@ window.TRANSLATIONS = {
       other: "Expérience avec",
       languages: "Langues",
       softTitle: "Compétences transversales",
-      lang: { ru: "Russe — Langue maternelle", en: "Anglais — C1", tr: "Turc — B1", it: "Italien — B1", fr: "Français — A2" },
+      lang: { ru: "Russe — Langue maternelle", en: "Anglais — C1", tr: "Turc — B1", it: "Italien — B1", fr: "Français — B1" },
       soft: {
         research: "Compétences de recherche et d'analyse",
         analytical: "Esprit analytique",
