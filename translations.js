@@ -87,7 +87,8 @@ window.TRANSLATIONS = {
         { title: "Italian Language — CEFR A2.1", meta: "50 hours · 2024–2025 · Written + oral exam", issuer: "University of Bologna — Centro Linguistico di Ateneo" }
       ],
       other: [
-        { title: "Poverty and Welfare Analysis", meta: "36 hours · June 2020 · Bishkek", issuer: "World Bank Group · UK Aid" }
+        { title: "Poverty and Welfare Analysis", meta: "36 hours · June 2020 · Bishkek", issuer: "World Bank Group · UK Aid" },
+        { title: "Inside LVMH — Operations & Supply-Chain, Retail & Client Experience", meta: "November 2026", issuer: "LVMH" }
       ]
     },
     goals: {
@@ -196,7 +197,8 @@ window.TRANSLATIONS = {
         { title: "Итальянский язык — CEFR A2.1", meta: "50 часов · 2024–2025 · письменный и устный экзамен", issuer: "Болонский университет — Centro Linguistico di Ateneo" }
       ],
       other: [
-        { title: "Анализ бедности и благосостояния", meta: "36 часов · июнь 2020 · Бишкек", issuer: "Всемирный банк · UK Aid" }
+        { title: "Анализ бедности и благосостояния", meta: "36 часов · июнь 2020 · Бишкек", issuer: "Всемирный банк · UK Aid" },
+        { title: "Inside LVMH — операции и цепочки поставок, розница и клиентский опыт", meta: "ноябрь 2026", issuer: "LVMH" }
       ]
     },
     goals: {
@@ -305,7 +307,8 @@ window.TRANSLATIONS = {
         { title: "Lingua Italiana — CEFR A2.1", meta: "50 ore · 2024–2025 · esame scritto e orale", issuer: "Università di Bologna — Centro Linguistico di Ateneo" }
       ],
       other: [
-        { title: "Poverty and Welfare Analysis", meta: "36 ore · giugno 2020 · Bishkek", issuer: "World Bank Group · UK Aid" }
+        { title: "Poverty and Welfare Analysis", meta: "36 ore · giugno 2020 · Bishkek", issuer: "World Bank Group · UK Aid" },
+        { title: "Inside LVMH — operations e supply chain, retail e client experience", meta: "novembre 2026", issuer: "LVMH" }
       ]
     },
     goals: {
@@ -414,7 +417,8 @@ window.TRANSLATIONS = {
         { title: "Langue italienne — CECR A2.1", meta: "50 heures · 2024–2025 · examen écrit et oral", issuer: "Université de Bologne — Centro Linguistico di Ateneo" }
       ],
       other: [
-        { title: "Analyse de la pauvreté et du bien-être", meta: "36 heures · juin 2020 · Bichkek", issuer: "Groupe Banque mondiale · UK Aid" }
+        { title: "Analyse de la pauvreté et du bien-être", meta: "36 heures · juin 2020 · Bichkek", issuer: "Groupe Banque mondiale · UK Aid" },
+        { title: "Inside LVMH — opérations et supply chain, retail et expérience client", meta: "novembre 2026", issuer: "LVMH" }
       ]
     },
     goals: {
